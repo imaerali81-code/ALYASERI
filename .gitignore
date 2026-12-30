@@ -39,3 +39,33 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/backups/
+
+# Private backup files
+founder-account-backup-*.json
+*.bak
+*.backup
+.env*
+
+# Backup source files
+*.backup.*
+
+# Android local and generated files
+android/.gradle/
+android/local.properties
+android/**/build/
+android/*.jks
+android/*.keystore
+
+# Private development tools
+inspect-*.ts
+inspect-*.cjs
+reset-founder-password.ts
+android/.idea/
+
+# Local test scripts
+activate-first-service.cjs
+alyaseri-schema-check.cjs
+check-services.cjs
+update-customer-orders.cjs
